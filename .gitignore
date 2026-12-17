@@ -1,0 +1,7 @@
+# Données sources (non redistribuées) et sorties volumineuses
+*.RData
+*.rds
+data/*.csv
+data/*.xlsx
+.Rhistory
+.Rproj.user/
